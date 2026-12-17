@@ -1,0 +1,5 @@
+numpy>=1.24
+opencv-python>=4.8
+# Optional, only for the deep embedder / real-video detector:
+#   torch>=2.0
+#   torchvision>=0.15
